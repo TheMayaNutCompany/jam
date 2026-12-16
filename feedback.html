@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en-US" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Give feedback | Jupiter Academy of Music</title>
+<meta name="description" content="Share website or lesson feedback with Jupiter Academy of Music. Choose a topic and open an email draft.">
+<style>*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#24203a;--ink-soft:#49435e;--accent:#49317d;--edge:#d7cee7;--wash:#f9f6fe;font:100%/1.55 system-ui,sans-serif}
+body{margin:0;background:var(--wash);color:var(--ink);overflow-wrap:anywhere}
+header,main,footer{width:min(100% - 2rem,54rem);margin-inline:auto}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;padding-block:1rem;border-bottom:1px solid var(--edge)}
+a{color:var(--accent);text-underline-offset:.18em;text-decoration-thickness:.1em}
+a:hover{text-decoration-thickness:.16em}
+a:focus-visible{outline:.18rem solid #462977;outline-offset:.22rem;border-radius:.2rem}
+.skip{position:absolute;inset-block-start:.5rem;inset-inline-start:.5rem;transform:translateY(-200%);background:#fff;padding:.7rem 1rem;z-index:2}
+.skip:focus{transform:none}
+header a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:650}
+main{padding-block:clamp(2rem,7vw,4.5rem) 2.5rem}
+.kicker{margin:0 0 .4rem;color:var(--accent);font-weight:700}
+h1,h2{font-family:Georgia,serif;line-height:1.13}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:0}
+.intro{max-width:42rem;margin:1rem 0 1.65rem;color:var(--ink-soft);font-size:1.08rem}
+.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1rem;margin:0;padding:0;list-style:none}
+.choice{display:flex;flex-direction:column;min-width:0;padding:clamp(1rem,3vw,1.5rem);background:white;border:1px solid var(--edge);border-radius:1rem}
+.choice h2{margin:0;font-size:1.55rem}
+.choice p{flex:1;margin:.7rem 0 1rem;color:var(--ink-soft)}
+.draft{display:inline-flex;align-self:flex-start;align-items:center;padding:.5rem .75rem;min-height:2.75rem;border:1px solid var(--accent);border-radius:.6rem;font-weight:650}
+.privacy{max-width:44rem;margin:1.25rem 0 0;color:var(--ink-soft)}
+footer{padding-block:1rem 1.5rem;border-top:1px solid var(--edge);color:var(--ink-soft)}
+@media(prefers-color-scheme:dark){html{scrollbar-color:#a497b5 #302a3a}}
+@media(forced-colors:active){a:focus-visible{outline-color:Highlight}}
+</style>
+<meta name="robots" content="noindex,nofollow"></head>
+<body>
+<a class="skip" href="#main">Skip to feedback</a>
+<header>
+<a href="./index.html">JAM home</a>
+<a href="./feedback-es.html" hreflang="es" lang="es">Español</a>
+</header>
+<main id="main" tabindex="-1">
+<p class="kicker">Jupiter Academy of Music</p>
+<h1>Give feedback</h1>
+<p class="intro">What worked well, or what could we do better? Choose a topic to open a draft in your email app. Nothing is sent until you send it.</p>
+<ul class="choices" role="list" aria-label="Feedback topics">
+<li class="choice"><h2>Website</h2><p>Tell us what was hard to find or what didn’t work. The page name helps us find the problem.</p><a class="draft" href="mailto:brad@jupiteracademyofmusic.com?subject=JAM%20website%20detail%20to%20review">Draft website feedback email</a></li>
+<li class="choice"><h2>Lessons</h2><p>Tell the academy what helped you learn, or what would make lessons better.</p><a class="draft" href="mailto:brad@jupiteracademyofmusic.com?subject=JAM%20lesson%20feedback">Draft lesson feedback email</a></li>
+</ul>
+<p class="privacy">Students: ask a parent or guardian to help. Please leave out children’s names and other personal details.</p>
+</main>
+<footer>Jupiter Academy of Music · Site v1.12</footer>
+</body>
+</html>
