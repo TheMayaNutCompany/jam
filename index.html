@@ -5714,9 +5714,9 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 </div>
 <header class="site-header">
 <div class="header-row">
-<button aria-controls="menuOverlay" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn">
+<div class="jam-home-menu-tools"><button aria-controls="menuOverlay" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn">
 <span aria-hidden="true" class="hamburger"><i></i><i></i><i></i></span>
-</button>
+</button><a class="jam-home-globe" href="languages/" aria-label="Languages" title="Languages"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></a></div>
 <a aria-label="Jupiter Academy of Music home" class="brand-link" href="#top">
 <span aria-hidden="true" class="brand-logo-shell"><img class="jam-print-logo" src="assets/images/brand/jam-logo-print.jpg" alt="" width="1536" height="1024" decoding="async"></span>
 </a>
@@ -5728,7 +5728,7 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 <a href="about-jam.html">About</a>
 <a href="#contact">Contact</a>
 <a href="index-es.html" hreflang="es" lang="es">ES</a>
-</nav>
+<a class="jam-home-globe" href="languages/" aria-label="Languages" title="Languages"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg></a></nav>
 <div class="header-actions jam-header-utility">
 <a aria-label="Call Brad Schechter at Jupiter Academy of Music, 561-747-6878" class="jam-header-phone" href="tel:+15617476878" title="Call Brad · 561-747-6878">
 <svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M7.2 3.8 9.8 7.7 8.3 9.2c1.1 2.6 3.2 4.7 5.8 5.8l1.5-1.5 3.9 2.6c.5.3.6 1 .3 1.5-1 1.7-2.7 2.6-4.7 2.4C9 19.2 4.1 14.3 3.3 8.2 3 6.2 4 4.5 5.7 3.5c.5-.3 1.1-.2 1.5.3Z"></path></svg>
@@ -5760,6 +5760,7 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 <a href="about-jam.html">About JAM</a>
 <a href="#contact">Contact</a>
 <a href="index-es.html" hreflang="es">Español</a>
+<a href="languages/">Languages</a>
 </nav>
 <div class="menu-contact">
 <strong>Brad Schechter · Primary lesson contact</strong>
@@ -5798,7 +5799,6 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 <div aria-label="Choose your next step" class="hero-actions">
 <a class="btn btn-primary music-cta" href="#signup">Ask About Lessons</a>
 <a class="btn music-cta" href="faculty.html">Our Instructors</a>
-<a class="btn music-cta" href="languages/">Languages</a>
 </div>
 <div class="jam-hero-tools"><small class="jam-hero-credit"><a href="https://commons.wikimedia.org/wiki/File:Jupiter_Lighthouse.JPG">Lighthouse photo by Dk100</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · cropped for display</small></div>
 </div>
@@ -6772,5 +6772,28 @@ Maplewood Drive. Families commonly approach the area from I-95, Florida's Turnpi
   a.href += '&body='+encodeURIComponent('Hi Brad, I’m interested in '+lessons+' with '+v+'. Could you let me know what times are available?');
 })();
 </script>
+<style id="jam-home-language">
+body .site-header .jam-home-menu-tools{display:none}
+html body .site-header a.jam-home-globe{box-sizing:border-box;display:inline-grid!important;place-items:center;width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;padding:0!important;border-radius:12px!important;color:var(--ink,#09283f);background:transparent;text-decoration:none}
+body .site-header .jam-home-globe svg{display:block;width:24px;height:24px}
+body .site-header .jam-home-globe:focus-visible{outline:2px solid #005ca8;outline-offset:-3px}
+body .site-header .jam-home-globe:hover{background:#e9f5ff}
+@media(max-width:1050px){
+ html body .site-header .jam-home-menu-tools{grid-column:1;display:flex;align-items:center;gap:0;justify-self:start}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn.menu-btn,
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn.menu-btn[aria-expanded="true"]{box-sizing:border-box;width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important;max-width:48px!important;max-height:48px!important;flex:0 0 48px!important;border-radius:12px!important;position:relative!important;inset:auto!important;margin:0!important;transform:none!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn .hamburger,
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn[aria-expanded="true"] .hamburger{position:relative!important;display:block!important;width:24px!important;height:24px!important;inset:auto!important;transform:none!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn .hamburger i{top:11px!important;left:0!important;width:24px!important;height:2px!important;transform-origin:center!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn:not([aria-expanded="true"]) .hamburger i:nth-child(1){transform:translateY(-7px)!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn:not([aria-expanded="true"]) .hamburger i:nth-child(2){transform:none!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn:not([aria-expanded="true"]) .hamburger i:nth-child(3){transform:translateY(7px)!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn[aria-expanded="true"] .hamburger i:nth-child(1){transform:rotate(45deg)!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn[aria-expanded="true"] .hamburger i:nth-child(2){opacity:0!important;transform:none!important}
+ html body .site-header .header-row .jam-home-menu-tools #menuBtn[aria-expanded="true"] .hamburger i:nth-child(3){transform:rotate(-45deg)!important}
+ body.menu-open .site-header .jam-home-globe{visibility:hidden}
+}
+@media(forced-colors:active){body .site-header .jam-home-globe:focus-visible{outline-color:Highlight}}
+</style>
 </body>
 </html>
