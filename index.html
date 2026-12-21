@@ -6762,10 +6762,14 @@ Maplewood Drive. Families commonly approach the area from I-95, Florida's Turnpi
 
 <script>
 (()=>{
-  const v=new URLSearchParams(location.search).get('preferred_instructor');
+  const params=new URLSearchParams(location.search);
+  const v=params.get('preferred_instructor')?.trim();
   const a=document.querySelector('#jamLessonEmail .btn');
   if(!a || !v || v.length>80 || !/^[\p{L} .'’,-]+$/u.test(v))return;
-  a.href += '&body='+encodeURIComponent('Hi Brad, I’m interested in lessons with '+v+'. Could you let me know what times are available?');
+  const requested=params.get('preferred_instrument');
+  const offered=new Set(['Piano','Guitar','Bass','Ukulele','Clarinet','Bass Clarinet','Drums','Cello','Intro','Trombone','Voice','Trumpet & Brass','JAM Junior','Tuba']);
+  const lessons=offered.has(requested)?requested+' lessons':'lessons';
+  a.href += '&body='+encodeURIComponent('Hi Brad, I’m interested in '+lessons+' with '+v+'. Could you let me know what times are available?');
 })();
 </script>
 </body>
