@@ -15,50 +15,31 @@
   new MutationObserver(lock).observe(root,{attributes:true,attributeFilter:['data-theme','style']});
 })();
 </script>
-<!-- JAM Faculty v262: regression and layout cleanup. Previous v261: optical iPad stability, neutral glass fallback, quieter personality and bio. -->
-<!-- JAM Faculty v204: August biography copy edit; preserves v203 functionality. -->
-<!-- JAM Faculty v173: unified card geometry, de-duplicated frame layers; v172 versioned search cue preserved. -->
-<!-- JAM Faculty v171: refined social-media vectors and optical spacing; portrait-name tombstone plaques; emojis follow headings; Ms. Sam role title simplified. -->
-<!-- JAM Faculty v168: clean piano-key SVG; stabilized bio previews; consolidated duplicate card measurements; responsive and interaction QA. JAM Faculty v165: rebuilt reusable instrument sprite glyphs, genuinely header-docked instrument directory across iPad/desktop/mobile, newsletter divider alignment, 22px footer logo flanking gaps, balanced three columns and compact bottom. Based on the exact v162 routing-preserved source. -->
-<!-- JAM Faculty v162: 47 stale staging-domain destinations normalized to v135 JAM site routes (index/about/privacy/terms); teacher handoff queries retained. All 15 cards, CSS, JS behavior, SEO metadata, and v161 JAM Jr. badge design preserved. -->
-<!-- V166: footer logo/chip alignment; refreshed social vectors; JAM Jr. icon position; faculty divider repair. -->
-<!-- V161: Ms. Sam / JAM Jr. corner badge refinement. -->
-<!-- V61: V60 pickup — clean emoji-only identity spacing, persistent light/dark instrument scrollbar, single-line instrument overflow handoff, centered bio profile peek. -->
-<!-- V59: no-compromise identity/motion/content audit — exact emoji rail geometry, clipped portrait resonance waves, animated A↔Z direction cue, verified JAM WhatsApp phone route. -->
-<!-- V40: additive systems pass built from V38; preserves the complete V38 faculty/instrument-rail baseline while refining instructor identity, interaction, accessibility, SEO, footer logic and timing. -->
-<!--
-JAM CONTINUITY CONTRACT — V36 FORMAL + FAMILY
-- Academy history: established 2003.
-- Founder: Sandra Baran.
-- Current active legal entity: Jupiter Academy of Music LLC, formed 2022.
-- Footer legal range: © 2022–[current year] Jupiter Academy of Music LLC.
-- Never imply the LLC itself was founded in 2003.
-- Preserve Website designed by <a class="designer-credit" href="#faculty-1">August Kokus</a>.
-- Preserve faculty order, established emoji mapping, accessible static HTML, and saved accessibility preferences.
-- See JAM continuity ledger maintained alongside this build before removing established behavior.
-- Resilience: real portrait loading/fallback states, non-blocking page-load feedback, no-JS content/navigation fallback, explicit form success/error/loading states, and local-time copyright synchronization.
-- SEO: no meta-keywords stuffing and no hreflang unless a true equivalent translated faculty page exists.
--->
-<!-- Website design: August Kokus, with assistance from ChatGPT (OpenAI) in code development, debugging and refinement. Human direction, editorial review and publishing responsibility remain with Jupiter Academy of Music. This is a development credit, not an endorsement or search-ranking signal. -->
-<!-- V52: tasteful Maya nut bio homage, responsive footer metadata grid, and collision-proof accessibility safe-zone logic. -->
-<!-- V51: pill-shaped translucent instrument chips, exact-level identity rail, subtle portrait rings, edge-space cleanup, metadata dedupe. -->
-<!-- V64: strict name-only faculty search, August drums, minimal PFP/name suggestions, minute-synchronized premier ribbon, visitor-local year rollover. -->
-<!-- V65: programmable seasonal ribbon messages on the exact 60-second heartbeat, symmetric Premier notes, hardened search clear-X/icon separator, and randomized blue-button music-note bursts. -->
-<!-- V70: special-role award badges; August visible title shortened to Admin. -->
-<!-- V69: role-color hierarchy refinement — Owner uses hot-pink glass; Founder uses deep JAM blue. -->
-<!-- V67: semantic role badges + search/browser icon hardening; carries all V66 behavior forward. -->
-<!-- V66: performance-safe compositor ribbon, 3px emoji inset, unified quicklink surfaces, and truthful microphone/X search states. -->
-<!-- V56: permanent desktop fusion; removes scroll-state paint toggling and overlaps header/directory by 1px to eliminate subpixel seam flicker. -->
-<!-- V25: no-compromise Instructors build — carries V24 forward, clarifies instructor selection, response expectations, primary-contact routing, and filter information without adding visual clutter. -->
-<!-- JAM STUDENT ID CONTRACT — future forms and portals:
-- Student IDs are immutable reference identifiers, never passwords or authentication secrets.
-- New canonical online students use the forward-growing Student ID namespace beginning at 0000001.
-- Legacy / exception / non-canonical manual records use the distinct shadow-ID namespace with a leading minus sign.
-- Returning-student forms may accept Student ID as an OPTIONAL field and must accept both namespaces.
-- A submitted ID may help link records, but private data or account access must never be exposed from the ID alone.
-- Form success should acknowledge receipt promptly; confirmation email may arrive a few minutes later.
--->
-<!-- If you’re reading this, a conscious POV greets you! 👁️👃🏻👁️ -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/><script id="jam-early-performance-mode">(()=>{try{const p=JSON.parse(localStorage.getItem('jamSiteToolsV1')||'{}'),q=new URLSearchParams(location.search),r=document.documentElement,s=q.get('safe')==='1',l=q.get('lite')==='1'||p.lite===true||navigator.connection?.saveData===true,e=p.energy===true;if(s)r.classList.add('jam-safe-mode');if(s||l)r.classList.add('jam-lite-mode');if(s||e)r.classList.add('jam-energy-saver');}catch(_){}})();</script>
 <title>Music Teachers &amp; Faculty in Jupiter, FL | Jupiter Academy of Music</title>
@@ -72,7 +53,7 @@ JAM CONTINUITY CONTRACT — V36 FORMAL + FAMILY
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="anonymous" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Marcellus&amp;family=Montserrat:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
-<!-- hreflang intentionally omitted until JAM publishes a truly equivalent translated instructors page. Pointing this page at a translated homepage would be incorrect. -->
+
 <meta content="website" property="og:type"/>
 <meta content="Jupiter Academy of Music" property="og:site_name"/>
 <meta content="Music Teachers &amp; Faculty in Jupiter, FL | Jupiter Academy of Music" property="og:title"/>
@@ -3319,9 +3300,9 @@ html[data-theme="dark"] body .search-wrap .jam-voice-feedback{background:#14364b
   html body .search-wrap .jam-voice-feedback{display:none!important;}
 }
 </style>
-<!-- V32 QA contract: the mobile menu has JavaScript enhancement plus a CSS fallback; global loading feedback must never appear as an unexplained top dash. -->
-<!-- JAM cross-device identity: browser tab, iOS Home Screen, Android/PWA and Windows tiles. -->
-<!-- DEPLOY CONTRACT: mirror this stable icon block on index.html. Google Search resolves the site favicon from the hostname home page. -->
+
+
+
 <link href="site.webmanifest" rel="manifest"/>
 <link href="icons/jam-favicon.ico" rel="icon" sizes="any"/>
 <link href="icons/jam-favicon-32.png" rel="icon" sizes="32x32" type="image/png"/>
@@ -3338,8 +3319,8 @@ html[data-theme="dark"] body .search-wrap .jam-voice-feedback{background:#14364b
 <meta content="yes" name="mobile-web-app-capable"/>
 <meta content="telephone=yes" name="format-detection"/>
 <meta content="strict-origin-when-cross-origin" name="referrer"/>
-<!-- JAM LOCAL NETWORK RULE: Schools, churches, neighborhoods and community organizations are service/referral context only. Do not imply affiliation, sponsorship, endorsement or student outcomes unless specifically documented. -->
-<!-- V27: best-faculty refinement — equalized comparison cards, simpler bio previews, stronger semantics, efficient mobile density, and V60-consistent interaction sizing without adding feature clutter. -->
+
+
 <script id="jam-faculty-v49-instrument-fit-runtime">
 (()=>{
   'use strict';
@@ -3359,7 +3340,7 @@ html[data-theme="dark"] body .search-wrap .jam-voice-feedback{background:#14364b
   if(document.fonts?.ready)document.fonts.ready.then(fit).catch(()=>{});
 })();
 </script>
-<!-- JAM Faculty v98: production audit + semantic/SEO/accessibility cleanup. Visual contract preserved. -->
+
 <meta content="1.10" name="jam-site-version"/><style id="jam-shared-chrome-sync">
 /* Consolidated jam-shared-chrome-sync — original cascade order retained */
 :root{--jam-shared-blue:#008cff;--jam-shared-blue2:#00a8ff;--jam-shared-sky:#73d7ff;--jam-shared-deep:#071f33;--jam-shared-line:#e9edf0;--jam-shared-header:58px;--jam-shared-ribbon:30px;}
@@ -4480,7 +4461,7 @@ html[data-theme="dark"] #jamMayaFooterV92 .jam-footer-white-zone .jam-v92-column
   #jamMayaFooterV92 .jam-footer-social-placeholder{background:Canvas!important;color:CanvasText!important;border-color:CanvasText!important;box-shadow:none!important;}
 }
 </style>
-<!-- V146 SEO rule: Do not invent hreflang. Add rel=alternate hreflang ONLY after a verified equivalent translated faculty page is published. -->
+
 <meta content="index, follow, max-image-preview:large" name="googlebot"/>
 <style id="jam-faculty-v146-premium-controls-and-bottom-sheets">
 /* Consolidated jam-faculty-v146-premium-controls-and-bottom-sheets — original cascade order retained */
@@ -4573,7 +4554,7 @@ html[data-theme="dark"] #facultyGrid .instrument-pills button.instrument-pill[ar
   html body nav.faculty-quicklinks .faculty-quicklink-icon{forced-color-adjust:auto!important;color:LinkText!important;background:Canvas!important;border:1px solid LinkText!important;}
 }
 </style>
-<!-- JAM Faculty v148 — Gregory's two program titles and reciprocal bio links (retained for v149) -->
+
 <style id="jam-faculty-v148-staff-roles">
 /* Consolidated jam-faculty-v148-staff-roles — original cascade order retained */
 #faculty-4>.portrait-wrap>.faculty-corner-badge{position:absolute!important;bottom:19px!important;top:auto!important;z-index:12!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;height:26px!important;min-height:26px!important;padding:0 9px!important;font:900 9px/1 Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;letter-spacing:.02em!important;white-space:nowrap!important;text-decoration:none!important;pointer-events:auto!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);box-shadow:inset 0 1px 0 rgba(255,255,255,.20),0 5px 12px rgba(13,29,45,.15)!important;}
@@ -4597,7 +4578,7 @@ html[data-theme="dark"] #faculty-4>.portrait-wrap>.faculty-corner-guitar{backgro
 #facultyGrid .faculty-bio a.faculty-bio-crosslink{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;}
 #facultyGrid .faculty-bio a.faculty-bio-crosslink:focus-visible{outline:2px solid #008CFF;outline-offset:2px;border-radius:2px;}
 </style>
-<!-- JAM Faculty v149 — interactive filter silhouettes and crisp role distinctions -->
+
 <style id="jam-faculty-v149-shape-morph-and-authentic-badges">
 /* Consolidated jam-faculty-v149-shape-morph-and-authentic-badges — original cascade order retained */
 #facultyFilters > button.filter{border-radius:999px!important;transition:border-radius .22s cubic-bezier(.2,.75,.2,1),
@@ -4642,7 +4623,7 @@ html[data-motion="reduced"] #facultyFilters > button.filter{transition:none!impo
   .instrument-ribbon-group a::after, .instrument-ribbon-group .ribbon-brand-statement::after{transition:none!important;}
 }
 </style>
-<!-- JAM Faculty v151 — legible shared instrument silhouettes, filter icons, and title bezels -->
+
 <style id="jam-faculty-v151-icon-legibility-and-badge-halos">
 /* Consolidated jam-faculty-v151-icon-legibility-and-badge-halos — original cascade order retained */
 #facultyGrid .instrument-pills .instrument-icon-svg, #facultyGrid .instrument-pills.jam-pill-dense .instrument-icon-svg, #facultyGrid .instrument-pills.jam-pill-ultra .instrument-icon-svg, #facultyGrid .instrument-pills.jam-pill-micro .instrument-icon-svg{display:block!important;width:17px!important;height:17px!important;flex:0 0 17px!important;min-width:17px!important;overflow:visible!important;stroke:currentColor!important;fill:none!important;stroke-width:1.75!important;stroke-linecap:round!important;stroke-linejoin:round!important;opacity:1!important;filter:none!important;transform:none!important;}
@@ -4661,7 +4642,7 @@ html[data-motion="reduced"] #facultyFilters > button.filter{transition:none!impo
   #facultyGrid .portrait-meta > .faculty-badge-admin::before, #facultyGrid #faculty-4 .faculty-corner-rock::before, #facultyGrid #faculty-2 .faculty-corner-rock::before{box-shadow:0 0 0 2.7px CanvasText!important;}
 }
 </style>
-<!-- V152: Ms. Sam’s introductory offering is JAM Jr. / JAM Junior, with legacy pre-k program link redirected to the new section. -->
+
 <style id="jam-faculty-v153-docked-instrument-filter-bar">
 /* Consolidated jam-faculty-v153-docked-instrument-filter-bar — original cascade order retained */
 @media (min-width:761px){
@@ -6263,7 +6244,7 @@ html[data-theme="dark"] body .site-header.jam-shared-site-header .hamburger i{ba
 html body .menu-overlay.jam-shared-menu .menu-panel{padding-top:max(72px,env(safe-area-inset-top))!important;}
 @media(prefers-reduced-motion:reduce){html body .site-header.jam-shared-site-header .hamburger i{transition:none!important;}}
 </style>
-<!-- JAM v205: compact leadership circles + provisional faculty profile -->
+
 <style id="jam-v205-leadership-and-placeholder">
 /* The leadership shortcuts sit at the top only. Never float over student-facing content. */
 .jam-v205-leadership{max-width:790px;margin:18px auto 28px;padding:12px 16px 15px;text-align:center;position:relative;isolation:isolate}
@@ -6290,7 +6271,7 @@ html[data-theme="dark"] #faculty-16 .jam-v205-pending{color:#bbcede}
 @media(max-width:480px){.jam-v205-leadership{margin:12px auto 18px;padding:9px 6px 10px}.jam-v205-leaders{gap:14px}.jam-v205-leader{width:118px}.jam-v205-circle{width:110px;height:110px}.jam-v205-caption{max-width:320px;margin-left:auto!important;margin-right:auto!important}}
 @media(prefers-reduced-motion:reduce){.jam-v205-circle{transition:none!important}.jam-v205-leader:hover .jam-v205-circle{transform:none!important}}
 </style>
-<!-- JAM Faculty v206: enlarged leader portrait shortcuts, transparent August CTA, Greg style traits -->
+
 <style id="jam-v206-polish">
 /* An explicitly chosen link to August; never auto-assign him on the signup form. */
 #faculty-1 .faculty-action.primary.js-start{gap:6px}
@@ -6308,8 +6289,7 @@ html[data-theme="dark"] #faculty-4 .jam-v206-trait-title{color:#b9d5e8}
 }
 @media(prefers-reduced-motion:reduce){#faculty-1 .jam-v206-red-arrow{transition:none!important}}
 </style>
-<!-- JAM v207 — optical centering and fine burgundy edging for August's voluntary request link.
-     Preserve the v206 arrow-on-button design and the existing sticky instructor search. -->
+
 <style id="jam-v207-centered-request-and-search">
 /* Equal-width side slots center the text exactly, even though the red emblem and pointer have different widths. */
 html body #facultyGrid #faculty-1 .faculty-action.primary.js-start {
@@ -6629,8 +6609,7 @@ html[data-theme="dark"] body .jam-v210-name-pill {
 }
 
 </style>
-<!-- v211: readable hot-pink BIO identity pill, visually paired with each instructor emoji.
-     Terminal override against legacy BIO typography and dark-mode selectors. -->
+
 <style id="jam-faculty-v211-bio-accent">
 html body #facultyGrid .faculty-card .faculty-bio .jam-bio-lead > .jam-bio-eyebrow {
   display:inline-flex!important;
@@ -6967,7 +6946,7 @@ html body #facultyGrid.grid>.faculty-card.jam-profile-active .instrument-line-sh
  html body #jamMayaFooterV92 .jam-v92-brand-stage>.jam-footer-logo-side{transition:none!important;}
 }
 </style>
-<!-- JAM Faculty v215: editorial, consistent faculty personality cards; realistic miniature instruments; curved name ribbons -->
+
 <style id="jam-faculty-v215-editorial-polish">
 /* One layout for every teacher: user-provided descriptors or a deliberately neutral two-line placeholder. */
 html body #facultyGrid .faculty-card .jam-v208-personality.jam-v215-personality,
@@ -7126,7 +7105,7 @@ html body .jam-v205-circle.jam-v215-no-photo .jam-v215-fallback-monogram{display
 html body .jam-v205-circle>.jam-v205-portrait-fallback{z-index:3!important;}
 html body .jam-v205-circle>img{z-index:4!important;}
 </style>
-<!-- JAM Faculty v216: metallic gold Brad role badge; quiet, interpretable traits -->
+
 <style id="jam-faculty-v216-finishing">
 /* The Owner/Director title is one role and should read as one polished banana-gold award. */
 html body #facultyGrid #faculty-2 .portrait-meta > .faculty-badge-owner{
@@ -7167,7 +7146,7 @@ html body #facultyGrid .jam-v208-personality .jam-v208-trait:focus-visible{outli
   }
 }
 </style>
-<!-- JAM v217: precise inner-arc portrait labels, chromatic A-Z, restrained editorial typography -->
+
 <style id="jam-faculty-v217-precision">
 :root{--jam-faculty-ui:"Instrument Sans","Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;}
 /* Instrument Sans is the accessible faculty microtypography; retain Marcellus for display headings
@@ -7274,7 +7253,7 @@ html[data-theme="dark"] body .jam-v205-circle .jam-v215-smile-text{fill:#1b3448!
  html body .jam-v205-circle .jam-v215-smile-band{fill:Canvas!important;stroke:CanvasText!important;}
 }
 </style>
-<!-- JAM v218: five intentional faculty traits, discreet flame mark and leadership rim gleam -->
+
 <style id="jam-faculty-v218-refinement">
 /* Readable 3+2 lines at all responsive sizes: no overflowing or third row. */
 html body #facultyGrid #faculty-1 .jam-v208-personality .jam-v208-traits{
@@ -7342,7 +7321,7 @@ html body .jam-v205-leader:is(:hover,:focus-visible) .jam-v205-circle{
  html body #facultyGrid #faculty-1 .faculty-name-row h2 .jam-v218-flame{filter:none!important;}
 }
 </style>
-<!-- JAM v219: balanced bespoke name flames, gentle distinction-dot animation, fixed season visibility. -->
+
 <style id="jam-faculty-v219-refinement">
 /* A symmetric pair of custom vector flames: a signature, not an oversized emoji. */
 html body #facultyGrid #faculty-1 .faculty-name-row h2{gap:5px!important;justify-content:center!important;}
@@ -7582,9 +7561,7 @@ html[data-jam-motion="off"] :is(.jam220-breeze-flame,.hero-slide,.hero-media,.ja
 @media(forced-colors:active){.jam222-local-guide,.jam222-local-guide a{color:CanvasText!important;background:Canvas!important;border-color:CanvasText!important}}
 </style>
 <script id="jam-v222-prepaint">(()=>{try{const x=JSON.parse(localStorage.getItem('jamSiteExperienceV220')||'{}');const dark=false; /* v264: page appearance is always light */document.documentElement.dataset.theme=dark?'dark':'light';document.documentElement.style.colorScheme=dark?'dark':'light';}catch(e){}})();</script>
-<style>.jam222-focus-tip{max-width:1050px;text-align:center;margin:7px auto 8px;padding:0 12px;color:#466b82;font-size:12px;line-height:1.6}.jam222-focus-tip a{color:#106a9e;text-underline-offset:3px}html[data-theme="dark"] .jam222-focus-tip{color:#c3dbe8}html[data-theme="dark"] .jam222-focus-tip a{color:#9ae0ff}</style><!-- If you’re reading this, hello! Belt and suspenders. 🎹
-     Keep the music accessible even when a fancy effect cannot play.
-     Meta keywords are obsolete; real value lives in clear content, semantics and craftsmanship. -->
+<style>.jam222-focus-tip{max-width:1050px;text-align:center;margin:7px auto 8px;padding:0 12px;color:#466b82;font-size:12px;line-height:1.6}.jam222-focus-tip a{color:#106a9e;text-underline-offset:3px}html[data-theme="dark"] .jam222-focus-tip{color:#c3dbe8}html[data-theme="dark"] .jam222-focus-tip a{color:#9ae0ff}</style>
 <style id="jam-v223-common">
 /* JAM v223 · fixed solid masthead; WCAG-friendly interactive controls */
 html{scrollbar-gutter:stable;}
@@ -9005,7 +8982,7 @@ html[data-theme="dark"] body .jam-v205-leadership .jam-v205-leader[data-jam-lead
 }
 </style>
 <noscript><style>.portrait-wrap .portrait-loader,.portrait-wrap .portrait-loader.jam-piano-mini{display:none!important}.portrait-wrap .portrait-fallback{opacity:1!important}.portrait-wrap .faculty-photo{visibility:hidden!important}.jam-v205-circle img{visibility:hidden!important}</style></noscript>
-<!-- v244: The no-JS navigation must be visible and must replace, not duplicate, the fixed header's 88px content offset. -->
+
 <noscript><style id="jam-v244-noscript-layout">
 html body .noscript-primary{
   position:relative!important;
@@ -9071,19 +9048,14 @@ html body footer .jam271-social-bar .jam271-pending{opacity:.65!important;cursor
 html body footer .jam271-social-bar .jam271-social-note{color:#06243b!important;font:600 11px/1.4 system-ui,sans-serif!important;text-align:center!important;margin:0!important;padding:0!important;}
 html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;background:#075e9c;}
 @media(max-width:480px){html body footer .jam271-social-bar .jam271-social-row{gap:2px!important;}html body footer .jam271-social-bar .jam271-divider{display:none!important;}}
-</style><style id="jam271-preview-status-css">.jam271-preview-status{padding:10px!important;background:#e7f5ff!important;color:#123b58!important;border:1px solid #a9d8f3!important;border-radius:9px!important;font-weight:700!important;}</style><meta name="robots" content="noindex,nofollow"></head>
-<!-- JAM FACULTY V155 — NAVIGATION, RIBBON AND PROGRAM LINKS — 2026.10.10 -->
-<!-- JAM FACULTY V128 — LEFT-ALIGNED TEACHES EYEBROW OVER FIRST INSTRUMENT — 2026.10.09 -->
-<!-- JAM FACULTY V129 — BIO LABEL, MATCHED THRESHOLD, AND TACTILE ACTIONS — 2026.10.09 -->
-<!-- JAM V23 PRODUCTION NOTES
-- site.webmanifest and icons/* ship with this build package; keep paths intact when deploying faculty.html at site root.
-- jam_cookie_consent + jamConsentV1 store the same essential/optional preference for one year; the cookie carries an explicit v1 prefix so a future consent-model bump can re-prompt correctly; no optional analytics/advertising code is loaded by this page.
-- If optional analytics is added later, gate it behind document.documentElement.dataset.cookieConsent === "allow" or the jam:consentchange event.
-- Keep visible local-service copy concise and factual. Do not add school/church/competitor names as SEO keywords unless a real page/service relationship warrants them.
-- Preserve current 15-person roster and preferred-instructor handoff; stale live-site instructors are intentionally absent.
--->
+</style><style id="jam271-preview-status-css">.jam271-preview-status{padding:10px!important;background:#e7f5ff!important;color:#123b58!important;border:1px solid #a9d8f3!important;border-radius:9px!important;font-weight:700!important;}</style><meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="jam-site-shared.css">
+</head>
+
+
+
+
 <body>
-<!-- v192: actual vector-directed backdrop pixel displacement; the bitmap encodes surface normals, not a background screenshot. -->
+
 <svg aria-hidden="true" focusable="false" height="0" id="jamV192LensDefs" style="position:absolute;width:0;height:0;overflow:hidden;pointer-events:none" width="0" xmlns="http://www.w3.org/2000/svg"><defs><filter color-interpolation-filters="sRGB" height="1" id="jamV192LiquidLens" width="1" x="0" y="0"><feimage height="100%" href="data:image/png;base64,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" preserveaspectratio="none" result="lensNormals" width="100%" x="0" y="0"></feimage><fedisplacementmap in="SourceGraphic" in2="lensNormals" scale="52" xchannelselector="R" ychannelselector="G"></fedisplacementmap></filter></defs></svg>
 <div aria-hidden="true" class="jam-mnc-hex-bg" id="jamMncHexBg"><svg aria-hidden="true" class="jam-v195-center-hexes" focusable="false" preserveaspectratio="xMidYMid slice" viewbox="0 0 1200 800">
 <g fill="none" stroke="currentColor" stroke-width="1.15" vector-effect="non-scaling-stroke">
@@ -9094,7 +9066,7 @@ html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;backgr
 </svg>
 <svg aria-hidden="true" class="jam-social-brand-icon jam-social-whatsapp-mark" focusable="false" viewbox="0 0 24 24"><path clip-rule="evenodd" d="M12.03 2.53a9.35 9.35 0 0 0-8.07 14.1L2.63 21.4l4.9-1.29a9.36 9.36 0 1 0 4.5-17.58Zm0 1.8a7.56 7.56 0 1 1-3.87 14.05l-.39-.23-2.58.68.7-2.51-.25-.4a7.56 7.56 0 0 1 6.39-11.6Zm-3.5 3.54c-.19 0-.48.08-.73.35-.25.27-.94.91-.94 2.2 0 1.3.96 2.55 1.1 2.73.13.17 1.86 2.95 4.51 3.98 2.21.86 2.66.69 3.14.64.48-.04 1.53-.63 1.74-1.24.22-.61.22-1.13.15-1.24-.07-.1-.24-.17-.5-.3-.26-.13-1.54-.76-1.77-.85-.24-.09-.41-.13-.59.13-.17.26-.67.85-.82 1.02-.15.18-.3.2-.56.07-.26-.13-1.09-.4-2.08-1.3-.78-.68-1.3-1.53-1.45-1.78-.15-.27-.02-.4.11-.53.12-.11.26-.3.4-.45.13-.16.17-.26.26-.44.09-.17.04-.33-.03-.46-.06-.13-.58-1.39-.79-1.9-.21-.49-.42-.43-.58-.43Z" fill-rule="evenodd"></path></svg>
 </div>
-<!-- JAM-FACULTY-V140-JOANN-SAM-EMOJI-DOT-GLOW-2026.10.09 --><!-- V27: current 15-person roster; people-only search; instrument filters own instrument discovery; card previews stay concise; preferred-instructor requests hand off to the homepage request form and remain subject to availability. -->
+
 <svg aria-hidden="true" class="jam-instrument-sprite" focusable="false" height="0" style="position:absolute;overflow:hidden" width="0">
 <symbol id="jam-icon-piano" viewbox="0 0 24 24"><rect height="15.8" rx="2.2" width="20.6" x="1.7" y="4.1"></rect><path d="M1.9 8.4h20.2M6 8.4v11.3M10 8.4v11.3M14 8.4v11.3M18 8.4v11.3"></path><path d="M5.2 8.5v6.1h2.25V8.5M9.15 8.5v6.1h2.25V8.5M17.1 8.5v6.1h2.25V8.5" fill="currentColor" stroke="none"></path><path d="M2.4 19.8h19.1" stroke-width="1.25"></path></symbol>
 <symbol id="jam-icon-guitar" viewbox="0 0 24 24"><g transform="rotate(33 12 12)"><path d="M10.8 2.2 10.1 4.4v7.3c-2.3-.8-4 .4-4.1 2.3 0 1 .5 1.8 1.3 2.3-1 .5-1.5 1.7-1.3 3 .5 2.5 2.8 3.8 6 3.8s5.5-1.3 6-3.8c.2-1.3-.3-2.5-1.3-3 .8-.5 1.3-1.3 1.3-2.3-.1-1.9-1.8-3.1-4.1-2.3V4.4l-.7-2.2z"></path><path d="M11 4.5h2M11 6.5h2M11 8.7h2M11 10.7h2M11.15 2l-2-1M12.85 2l2-1M10.3 4 8.8 3M13.7 4l1.5-1M10.6 6l-1.5-.7M13.4 6l1.5-.7" stroke-width=".85"></path><circle cx="12" cy="16.7" r="1.55"></circle><path d="M9.8 20.1h4.4M11.2 3v17.1m.65-17.1v17.1m.65-17.1v17.1" stroke-width=".55"></path></g></symbol>
@@ -9113,7 +9085,7 @@ html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;backgr
 <symbol id="jam-icon-all" viewbox="0 0 24 24"><path d="M3 6.4h18M3 11.8h18M3 17.2h18" opacity=".6"></path><path d="M9.2 18.8V4.8L17.8 3v13.5M9.2 7.7l8.6-1.8"></path><ellipse cx="6.7" cy="19.1" rx="2.5" ry="1.8" transform="rotate(-18 6.7 19.1)"></ellipse><ellipse cx="15.3" cy="16.7" rx="2.5" ry="1.8" transform="rotate(-18 15.3 16.7)"></ellipse></symbol>
 </svg>
 <a class="skip-link" href="#facultyDirectoryLabel">Skip to instructors</a>
-<!-- Desktop keeps the full navigation. Touch tablets and phones collapse navigation into the popup menu; phone stays available at upper right. -->
+
 <div aria-label="Instruments, programs, and Jupiter Academy of Music highlights" class="instrument-ribbon">
 <div class="instrument-ribbon-track">
 <div class="instrument-ribbon-group"><span class="jam247-ribbon-observance" data-ribbon-seasonal="" hidden=""></span>
@@ -9128,14 +9100,14 @@ html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;backgr
 <div class="header-row">
 <button aria-controls="menuOverlay" aria-expanded="false" aria-label="Open menu" class="menu-btn" id="menuBtn" type="button"><span aria-hidden="true" class="hamburger"><i></i><i></i><i></i></span></button>
 <a aria-label="Jupiter Academy of Music home" class="brand-link" href="index.html"><span aria-hidden="true" class="brand-logo-shell"><span class="circle-jam-mark">JAM</span></span></a>
-<nav aria-label="Primary navigation" class="desktop-nav"><a href="index.html">Home</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><span aria-label="Spanish website in preparation" class="jam-spanish-soon" lang="es" title="Versión en español en preparación">ES · Soon</span></nav>
+<nav aria-label="Primary navigation" class="desktop-nav"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><span aria-label="Spanish website in preparation" class="jam-spanish-soon" lang="es" title="Versión en español en preparación">ES · Soon</span></nav>
 <div class="header-actions jam-header-utility">
 <a aria-label="Call Brad Schechter at Jupiter Academy of Music, 561-747-6878" class="jam-shared-header-phone" href="tel:+15617476878" title="Call Brad · 561-747-6878"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M7.2 3.8 9.8 7.7 8.3 9.2c1.1 2.6 3.2 4.7 5.8 5.8l1.5-1.5 3.9 2.6c.5.3.6 1 .3 1.5-1 1.7-2.7 2.6-4.7 2.4C9 19.2 4.1 14.3 3.3 8.2 3 6.2 4 4.5 5.7 3.5c.5-.3 1.1-.2 1.5.3Z"></path></svg></a>
 <a aria-label="Jupiter Academy of Music, 500 Commerce Way W, Jupiter, Florida 33458" class="jam-shared-header-location" href="https://www.google.com/maps/search/?api=1&amp;query=500+Commerce+Way+W+Jupiter+FL+33458" rel="noopener noreferrer" target="_blank" title="500 Commerce Way W, Jupiter, FL 33458"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M12 21s6-5.35 6-11a6 6 0 1 0-12 0c0 5.65 6 11 6 11Z"></path><circle cx="12" cy="10" r="2.15"></circle></svg><span>500 Commerce Way W · </span></a>
 <a aria-label="Get Started" class="get-started-btn" href="index.html#signup"><span class="jam-start-full">Get Started</span><span aria-hidden="true" class="jam-start-compact">Start</span></a>
 </div></div></header>
-<noscript><nav aria-label="Essential navigation without JavaScript" class="noscript-primary"><a href="index.html">Home</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><a href="https://jupiteracademyofmusic.com/classes/">Lessons &amp; Programs</a><a href="index.html#signup">Sign Up</a><a href="index.html#contact">Contact</a></nav></noscript>
-<div aria-hidden="true" class="menu-overlay jam-shared-menu" id="menuOverlay"><div class="menu-backdrop" id="menuBackdrop"></div><aside aria-label="Site menu" aria-modal="true" class="menu-panel" role="dialog" tabindex="-1"><span aria-hidden="true" class="jam253-glass-rim"></span><div class="menu-panel-head"><div class="jam-menu-brand"><span class="jam-menu-mark">JAM</span><span class="jam-menu-title"><strong>Menu</strong><small>Jupiter Academy of Music</small></span></div><button aria-hidden="true" aria-label="Close menu" class="menu-close" hidden="" id="menuClose" tabindex="-1" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button></div><nav aria-label="Quick lesson actions" class="jam255-menu-shortcuts"><a href="https://jupiteracademyofmusic.com/classes/"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 6c-3-2-6-2.1-9-1v13c3-1.1 6-1 9 1 3-2 6-2.1 9-1V5c-3-1.1-6-1-9 1ZM12 6v13"></path></svg><strong>Learn</strong><small>Programs</small></a><a href="index.html#calendar"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg><strong>Plan</strong><small>Schedule</small></a><a href="index.html#signup"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 2 3.2 6.5 7.2 1-5.2 5 1.3 7.2-6.5-3.5-6.5 3.5 1.3-7.2-5.2-5 7.2-1Z"></path></svg><strong>Start</strong><small>Enroll</small></a></nav><nav aria-label="Mobile navigation" class="menu-links"><a href="index.html">Home</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><span aria-label="Spanish website in preparation" class="jam-spanish-soon" lang="es" title="Versión en español en preparación">ES · Soon</span><a href="https://jupiteracademyofmusic.com/classes/">Lessons &amp; Programs</a><a href="index.html#signup">Sign Up</a><a href="index.html#contact">Contact</a></nav><div class="menu-contact"><strong>Brad Schechter · Primary lesson contact</strong><a href="tel:+15617476878">561-747-6878</a><a href="mailto:brad@jupiteracademyofmusic.com">brad@jupiteracademyofmusic.com</a><span>500 Commerce Way W, Jupiter, FL 33458</span></div><div aria-label="Social media placeholders" class="menu-socials"><span aria-label="Facebook" class="social-placeholder"><span class="brand-glyph">f</span></span><span aria-label="Instagram" class="social-placeholder"><span class="brand-glyph">◎</span></span><span aria-label="Threads" class="social-placeholder"><span class="brand-glyph">@</span></span><span aria-label="YouTube" class="social-placeholder"><span class="brand-glyph">▶</span></span><span aria-label="X" class="social-placeholder"><span class="brand-glyph">X</span></span><span aria-label="TikTok" class="social-placeholder"><span class="brand-glyph">♪</span></span></div></aside></div>
+<noscript><nav aria-label="Essential navigation without JavaScript" class="noscript-primary"><a href="index.html">Home</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><a href="lessons.html">Lessons &amp; Programs</a><a href="index.html#signup">Sign Up</a><a href="index.html#contact">Contact</a></nav></noscript>
+<div aria-hidden="true" class="menu-overlay jam-shared-menu" id="menuOverlay"><div class="menu-backdrop" id="menuBackdrop"></div><aside aria-label="Site menu" aria-modal="true" class="menu-panel" role="dialog" tabindex="-1"><span aria-hidden="true" class="jam253-glass-rim"></span><div class="menu-panel-head"><div class="jam-menu-brand"><span class="jam-menu-mark">JAM</span><span class="jam-menu-title"><strong>Menu</strong><small>Jupiter Academy of Music</small></span></div><button aria-hidden="true" aria-label="Close menu" class="menu-close" hidden="" id="menuClose" tabindex="-1" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="M6 6l12 12"></path><path d="M18 6 6 18"></path></svg></button></div><nav aria-label="Quick lesson actions" class="jam255-menu-shortcuts"><a href="lessons.html"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 6c-3-2-6-2.1-9-1v13c3-1.1 6-1 9 1 3-2 6-2.1 9-1V5c-3-1.1-6-1-9 1ZM12 6v13"></path></svg><strong>Learn</strong><small>Programs</small></a><a href="index.html#calendar"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="5"></rect><path d="M7 2v6M17 2v6M3 10h18"></path></svg><strong>Plan</strong><small>Schedule</small></a><a href="index.html#signup"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 2 3.2 6.5 7.2 1-5.2 5 1.3 7.2-6.5-3.5-6.5 3.5 1.3-7.2-5.2-5 7.2-1Z"></path></svg><strong>Start</strong><small>Enroll</small></a></nav><nav aria-label="Mobile navigation" class="menu-links"><a href="index.html">Home</a><a aria-current="page" class="active" href="faculty.html">Instructors</a><a href="rates.html">Rates</a><a href="about-jam.html">About</a><a href="events.html">Events</a><span aria-label="Spanish website in preparation" class="jam-spanish-soon" lang="es" title="Versión en español en preparación">ES · Soon</span><a href="lessons.html">Lessons &amp; Programs</a><a href="index.html#signup">Sign Up</a><a href="index.html#contact">Contact</a></nav><div class="menu-contact"><strong>Brad Schechter · Primary lesson contact</strong><a href="tel:+15617476878">561-747-6878</a><a href="mailto:brad@jupiteracademyofmusic.com">brad@jupiteracademyofmusic.com</a><span>500 Commerce Way W, Jupiter, FL 33458</span></div><div aria-label="Social media placeholders" class="menu-socials"><span aria-label="Facebook" class="social-placeholder"><span class="brand-glyph">f</span></span><span aria-label="Instagram" class="social-placeholder"><span class="brand-glyph">◎</span></span><span aria-label="Threads" class="social-placeholder"><span class="brand-glyph">@</span></span><span aria-label="YouTube" class="social-placeholder"><span class="brand-glyph">▶</span></span><span aria-label="X" class="social-placeholder"><span class="brand-glyph">X</span></span><span aria-label="TikTok" class="social-placeholder"><span class="brand-glyph">♪</span></span></div></aside></div>
 <main>
 <div class="faculty-shell"><h1 class="sr-only" id="facultyTitle">Jupiter Academy of Music instructors</h1>
 <div aria-live="polite" class="jam-v219-seasonal-greeting" hidden="" role="status"><span aria-hidden="true" class="jam-v219-season-spark">✦</span><span class="jam-v219-season-text"></span><span aria-hidden="true" class="jam-v219-season-spark">✦</span></div>
@@ -9169,7 +9141,7 @@ html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;backgr
 </div><div aria-hidden="true" class="filter-scrollbar"><span class="filter-scrollbar-thumb"></span></div></div><button aria-label="Next instrument" class="filter-scroll-arrow filter-scroll-next" disabled="" title="Next instrument" type="button"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><path d="m9.5 6.5 5.5 5.5-5.5 5.5"></path></svg></button></div></div>
 </section>
 <section aria-labelledby="facultyEmptyTitle" class="empty" hidden="" id="emptyState"><h2 id="facultyEmptyTitle">No instructors match your search</h2><p>Try a different name or instrument, or show all instructors.</p><div class="empty-actions"><button id="emptyReset" type="button">Show all instructors</button><a href="index.html#signup">Ask JAM for help</a></div></section>
-<nav aria-label="Helpful faculty links" class="faculty-quicklinks"><a href="https://jupiteracademyofmusic.com/classes/"><span class="faculty-quicklink-copy"><strong>Learn</strong><span>Lessons &amp; programs</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 6.6C9.7 4.5 6.3 4.1 3 5v13.3c3.5-1 6.8-.6 9 1.2 2.3-1.8 5.6-2.2 9-1.2V5c-3.3-.9-6.7-.5-9 1.6Z"></path><path d="M12 6.6v12.9M5.6 9.3c1.6-.25 3.2-.05 4.4.65M14.1 9.95c1.2-.7 2.8-.9 4.4-.65"></path></svg></span></a><a href="rates.html"><span class="faculty-quicklink-copy"><strong>Plan</strong><span>Rates &amp; scheduling</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16.1" rx="2.6" width="17.6" x="3.2" y="4.6"></rect><path d="M7.4 2.7v4.1m9.2-4.1v4.1M3.5 9.7h17"></path><path d="m8.2 15.1 2.6 2.5 5.1-5.3"></path></svg></span></a><a href="index.html#signup"><span class="faculty-quicklink-copy"><strong>Start</strong><span>Let JAM help with the match</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 2.7 2.7 5.9 6.5.7-4.8 4.5 1.3 6.4-5.7-3.1-5.7 3.1 1.3-6.4-4.8-4.5 6.5-.7z"></path><path d="m10.3 13 1.3 1.3 2.6-2.9" stroke-width="1.5"></path></svg></span></a></nav>
+<nav aria-label="Helpful faculty links" class="faculty-quicklinks"><a href="lessons.html"><span class="faculty-quicklink-copy"><strong>Learn</strong><span>Lessons &amp; programs</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 6.6C9.7 4.5 6.3 4.1 3 5v13.3c3.5-1 6.8-.6 9 1.2 2.3-1.8 5.6-2.2 9-1.2V5c-3.3-.9-6.7-.5-9 1.6Z"></path><path d="M12 6.6v12.9M5.6 9.3c1.6-.25 3.2-.05 4.4.65M14.1 9.95c1.2-.7 2.8-.9 4.4-.65"></path></svg></span></a><a href="rates.html"><span class="faculty-quicklink-copy"><strong>Plan</strong><span>Rates &amp; scheduling</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="16.1" rx="2.6" width="17.6" x="3.2" y="4.6"></rect><path d="M7.4 2.7v4.1m9.2-4.1v4.1M3.5 9.7h17"></path><path d="m8.2 15.1 2.6 2.5 5.1-5.3"></path></svg></span></a><a href="index.html#signup"><span class="faculty-quicklink-copy"><strong>Start</strong><span>Let JAM help with the match</span></span><span aria-hidden="true" class="faculty-quicklink-icon"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="m12 2.7 2.7 5.9 6.5.7-4.8 4.5 1.3 6.4-5.7-3.1-5.7 3.1 1.3-6.4-4.8-4.5 6.5-.7z"></path><path d="m10.3 13 1.3 1.3 2.6-2.9" stroke-width="1.5"></path></svg></span></a></nav>
 <noscript><p class="noscript-note">Profiles are below. Search and filters need JavaScript.</p></noscript>
 <section aria-labelledby="jam-v205-leaders-title" class="jam-v205-leadership">
 <h2 id="jam-v205-leaders-title">Meet the people shaping JAM</h2>
@@ -9211,7 +9183,7 @@ html body footer .jam271-social-bar .jam271-divider{width:1px;height:27px;backgr
 <h2 id="faculty-name-1"><a aria-label="View full profile for August Kokus" href="#faculty-1" title="View August Kokus full profile">August Kokus</a></h2>
 </div>
 </div>
-<div class="portrait-meta"><a aria-label="Admin — JAM website and privacy information" class="faculty-badge faculty-badge-admin faculty-badge-link" data-corner-slot="bottom-left" href="https://jupiteracademyofmusic.com/privacy-policy/" title="Admin — JAM website and privacy information">Admin</a></div>
+<div class="portrait-meta"><a aria-label="Admin — JAM website and privacy information" class="faculty-badge faculty-badge-admin faculty-badge-link" data-corner-slot="bottom-left" href="https://jupiteracademyofmusic.com/contact/" title="Admin — JAM website and privacy information">JAM office</a></div>
 </div>
 <div class="faculty-card-body">
 <div class="jam237-teaching-row jam240-cols-4 jam240-count-7">
@@ -9228,7 +9200,7 @@ For <strong class="jam-bio-person-name">August Kokus</strong>, music is a world 
 </div>
 </div>
 </article>
-<!-- Provisional instructor identity: verify spelling, surname, subjects, photo and teaching record before publishing. -->
+
 <article aria-labelledby="faculty-name-16" class="faculty-card faculty-card-provisional" data-name="barbra" data-tags="cello strings" id="faculty-16">
 <span aria-hidden="true" class="jam241-card-index">02</span>
 <div aria-busy="false" class="portrait-wrap" data-image-state="error">
@@ -9528,7 +9500,7 @@ Piano teacher and performer <strong class="jam-bio-person-name">JoAnn Floyd</str
 </p>
 </div>
 <div class="faculty-actions">
-<a aria-label="View JAM Junior program details with Ms. Sam" class="faculty-action secondary" href="https://jupiteracademyofmusic.com/classes/">
+<a aria-label="View JAM Junior program details with Ms. Sam" class="faculty-action secondary" href="lessons.html">
 <span class="profile-action-label">Program details</span>
 </a>
 <a aria-label="Ask Jupiter Academy of Music about the JAM Junior program" class="faculty-action primary" href="index.html#signup"><span class="request-label">Ask about JAM Jr.</span><svg aria-hidden="true" class="jam-request-click-icon" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.5 3.2v4M2.9 5.7h5.2M7.7 9.1l1.2 10.5 3.5-3 3.1 4.4 2.5-1.7-3-4.2 4.5-.9z"></path><path d="M13.3 3.3l-1.3 2.4M18.9 6.1l-3.2 1.4"></path></svg></a>
@@ -9695,6 +9667,7 @@ Jazz guitarist, author and educator <strong class="jam-bio-person-name">Tom Floy
 </article>
 </section>
 </div>
+<section class="jam-crosslinks" aria-label="Quick links for families"><strong>For families</strong><nav class="jam-crosslinks-row" aria-label="JAM resources"><a href="lessons.html">Lessons</a><a href="programs.html">Programs</a><a href="family-resources.html">Family resources</a><a href="https://jupiteracademyofmusic.com/contact/">Official lesson inquiry</a><a href="site-map.html">Site map</a></nav></section>
 </main>
 <section aria-labelledby="lessonSignupTitle" class="lesson-signup-band">
 <div class="lesson-signup-inner">
@@ -9706,7 +9679,7 @@ Jazz guitarist, author and educator <strong class="jam-bio-person-name">Tom Floy
 </div>
 <div class="lesson-signup-form lesson-signup-actions">
 <a class="lesson-signup-submit" href="index.html#signup">Preview lesson request <span aria-hidden="true">→</span></a>
-<a class="lesson-signup-secondary" href="https://jupiteracademyofmusic.com/classes/">Explore lesson options</a>
+<a class="lesson-signup-secondary" href="lessons.html">Explore lesson options</a>
 <p class="lesson-signup-note">Choose your instrument and, if you have one, a preferred instructor. Instructor requests are subject to availability.</p>
 </div>
 </div>
@@ -9714,7 +9687,7 @@ Jazz guitarist, author and educator <strong class="jam-bio-person-name">Tom Floy
 <div aria-hidden="true" class="faculty-bottom-fade"></div>
 
 <footer class="site-footer jam-v92-footer" id="jamMayaFooterV92"><div aria-label="Contact and social media" class="jam271-social-bar"><div class="jam271-social-row"><a aria-label="Studio videos" class="jam271-contact" href="https://jupiteracademyofmusic.com/videos/" title="Studio videos"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="4" width="18" x="3" y="5"></rect><path d="m10 9 5 3-5 3Z"></path></svg></a><a aria-label="Email JAM" class="jam271-contact" href="mailto:brad@jupiteracademyofmusic.com" title="Email JAM"><svg aria-hidden="true" viewbox="0 0 24 24"><rect height="14" rx="3" width="18" x="3" y="5"></rect><path d="m4 7 8 6 8-6"></path></svg></a><a aria-label="Call JAM" class="jam271-contact" href="tel:+15617476878" title="Call JAM"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M7 3 10 8 8 10c1.4 3 3 4.6 6 6l2-2 5 3-1 4C10 22 2 14 3 4Z"></path></svg></a><span aria-hidden="true" class="jam271-divider"></span><span aria-label="facebook: profile link pending" class="jam271-pending" role="img" title="facebook: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 320 512"><path d="M80 299.3V512H196V299.3h86.5l18-97.8H196V166.9c0-51.7 20.3-71.5 72.7-71.5c16.3 0 29.4 .4 37 1.2V7.9C291.4 4 256.4 0 236.2 0C129.3 0 80 50.5 80 159.4v42.1H14v97.8H80z"></path></svg></span><span aria-label="instagram: profile link pending" class="jam271-pending" role="img" title="instagram: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 448 512"><defs><lineargradient id="jam-v170-instagram" x1="0%" x2="100%" y1="100%" y2="0%"><stop offset="0" stop-color="#FEDA75"></stop><stop offset=".30" stop-color="#FA7E1E"></stop><stop offset=".56" stop-color="#D62976"></stop><stop offset=".80" stop-color="#962FBF"></stop><stop offset="1" stop-color="#4F5BD5"></stop></lineargradient></defs><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path></svg></span><span aria-label="threads: profile link pending" class="jam271-pending" role="img" title="threads: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 448 512"><path d="M331.5 235.7c2.2 .9 4.2 1.9 6.3 2.8c29.2 14.1 50.6 35.2 61.8 61.4c15.7 36.5 17.2 95.8-30.3 143.2c-36.2 36.2-80.3 52.5-142.6 53h-.3c-70.2-.5-124.1-24.1-160.4-70.2c-32.3-41-48.9-98.1-49.5-169.6V256v-.2C17 184.3 33.6 127.2 65.9 86.2C102.2 40.1 156.2 16.5 226.4 16h.3c70.3 .5 124.9 24 162.3 69.9c18.4 22.7 32 50 40.6 81.7l-40.4 10.8c-7.1-25.8-17.8-47.8-32.2-65.4c-29.2-35.8-73-54.2-130.5-54.6c-57 .5-100.1 18.8-128.2 54.4C72.1 146.1 58.5 194.3 58 256c.5 61.7 14.1 109.9 40.3 143.3c28 35.6 71.2 53.9 128.2 54.4c51.4-.4 85.4-12.6 113.7-40.9c32.3-32.2 31.7-71.8 21.4-95.9c-6.1-14.2-17.1-26-31.9-34.9c-3.7 26.9-11.8 48.3-24.7 64.8c-17.1 21.8-41.4 33.6-72.7 35.3c-23.6 1.3-46.3-4.4-63.9-16c-20.8-13.8-33-34.8-34.3-59.3c-2.5-48.3 35.7-83 95.2-86.4c21.1-1.2 40.9-.3 59.2 2.8c-2.4-14.8-7.3-26.6-14.6-35.2c-10-11.7-25.6-17.7-46.2-17.8H227c-16.6 0-39 4.6-53.3 26.3l-34.4-23.6c19.2-29.1 50.3-45.1 87.8-45.1h.8c62.6 .4 99.9 39.5 103.7 107.7l-.2 .2zm-156 68.8c1.3 25.1 28.4 36.8 54.6 35.3c25.6-1.4 54.6-11.4 59.5-73.2c-13.2-2.9-27.8-4.4-43.4-4.4c-4.8 0-9.6 .1-14.4 .4c-42.9 2.4-57.2 23.2-56.2 41.8l-.1 .1z"></path></svg></span><span aria-label="youtube: profile link pending" class="jam271-pending" role="img" title="youtube: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 576 512"><path d="M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"></path></svg></span><span aria-label="x: profile link pending" class="jam271-pending" role="img" title="x: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 512 512"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"></path></svg></span><span aria-label="tiktok: profile link pending" class="jam271-pending" role="img" title="tiktok: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 448 512"><path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"></path></svg></span><span aria-label="whatsapp: profile link pending" class="jam271-pending" role="img" title="whatsapp: profile link pending"><svg aria-hidden="true" class="jam-social-brand-icon jam-social-vector-v170" focusable="false" preserveaspectratio="xMidYMid meet" viewbox="0 0 448 512"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"></path></svg></span></div><p class="jam271-social-note">Videos, email and phone · Social profiles pending confirmation</p></div><div class="jam-v92-footer-inner"><div class="jam-v92-brand-stage"><a aria-label="Visit the official Jupiter Academy of Music website" class="jam-footer-identity-chip jam-footer-identity-chip-social jam-footer-logo-side" href="https://jupiteracademyofmusic.com/" title="Official JAM website"><span aria-hidden="true" class="jam-footer-chip-symbol jam-footer-chip-web"><svg aria-hidden="true" class="jam-footer-web-globe" focusable="false" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3c-2.8 2.5-4.2 5.5-4.2 9s1.4 6.5 4.2 9M12 3c2.8 2.5 4.2 5.5 4.2 9"></path></svg></span><span class="jam223-chip-stack"><span class="jam223-chip-eyebrow">JAM website</span><span class="jam223-chip-value">www.jupiteracademyofmusic.com</span></span></a><div class="jam-footer-center-stack"><a aria-label="Jupiter Academy of Music home" class="jam-v92-logo-lock" href="index.html"><span aria-hidden="true" class="jam-footer-logo-placeholder"><span>JAM</span></span></a><address class="jam-footer-address jam-footer-address-under-logo">500 Commerce Way W · Jupiter, FL 33458</address></div><a aria-label="Email Jupiter Academy of Music at brad@jupiteracademyofmusic.com" class="jam-footer-identity-chip jam-footer-identity-chip-email jam-footer-logo-side" href="mailto:brad@jupiteracademyofmusic.com" title="Email Brad at JAM"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24"><rect height="13" rx="2.4" width="18" x="3" y="5.5"></rect><path d="m4.5 7 7.5 6 7.5-6"></path></svg><span class="jam223-chip-stack"><span class="jam223-chip-eyebrow">Email JAM</span><span class="jam223-chip-value">brad@jupiteracademyofmusic.com</span></span></a></div>
-<div aria-label="Jupiter Academy of Music footer navigation and information" class="jam-footer-white-zone"><div class="jam-v92-columns"><nav aria-label="Academy"><h3>Academy</h3><ul><li><a href="index.html">Home</a></li><li><a aria-current="page" class="is-current" href="faculty.html">Our Instructors</a></li><li><a href="about-jam.html">About JAM</a></li><li><span aria-label="Testimonials and reviews page planned" class="jam-v193-future-link">Testimonials &amp; Reviews <small>Coming soon</small></span></li><li><a href="events.html">Events &amp; Performances</a></li><li><a href="index.html#calendar">Lesson Scheduling</a></li><li><a href="mailto:brad@jupiteracademyofmusic.com">Contact the Academy</a></li><li><a href="rates.html">Lesson Rates &amp; Fees</a></li></ul></nav><nav aria-label="Lessons &amp; Programs"><h3>Lessons &amp; Programs</h3><ul><li><a href="https://jupiteracademyofmusic.com/classes/">Explore Lessons</a></li><li><a href="https://jupiteracademyofmusic.com/classes/">JAM Jr. — Introduction to Music</a></li><li><a href="https://jupiteracademyofmusic.com/classes/">Rock Band</a></li><li><a href="faculty.html">Find Your Instructor</a></li><li><a href="index.html#signup">Request Lessons</a></li><li><a href="tel:+15617476878">Call About Scheduling</a></li></ul></nav><nav aria-label="Information"><h3>Information</h3><ul><li><a href="https://jupiteracademyofmusic.com/health-safety-agreement/">Health &amp; Safety</a></li><li><a href="https://jupiteracademyofmusic.com/contact/">Display &amp; accessibility settings</a></li><li><a href="https://jupiteracademyofmusic.com/privacy-policy/">Privacy Policy</a></li><li><a href="https://jupiteracademyofmusic.com/privacy-policy/">Privacy and cookie information</a></li><li><span aria-label="Terms of Use page not yet published" class="jam260-terms-text">Terms of Use</span></li><li><a href="./feedback.html">Give Feedback</a></li></ul></nav></div><div class="jam-v92-footer-bottom"><p class="jam-footer-legal">© 2022–<span class="js-current-year" id="year">2026</span> Jupiter Academy of Music LLC. All rights reserved.</p><p class="jam-v92-credit"><span class="jam-site-version-label" title="Website year · last-edited month">Site v1.12</span><span aria-hidden="true" class="jam-footer-dot">·</span> Website designed by <a href="#faculty-1">August Kokus</a></p></div></div></div></footer>
+<div aria-label="Jupiter Academy of Music footer navigation and information" class="jam-footer-white-zone"><div class="jam-v92-columns"><nav aria-label="Academy"><h3>Academy</h3><ul><li><a href="index.html">Home</a></li><li><a aria-current="page" class="is-current" href="faculty.html">Our Instructors</a></li><li><a href="about-jam.html">About JAM</a></li><li><span aria-label="Testimonials and reviews page planned" class="jam-v193-future-link">Testimonials &amp; Reviews <small>Coming soon</small></span></li><li><a href="events.html">Events &amp; Performances</a></li><li><a href="index.html#calendar">Lesson Scheduling</a></li><li><a href="mailto:brad@jupiteracademyofmusic.com">Contact the Academy</a></li><li><a href="rates.html">Lesson Rates &amp; Fees</a></li></ul></nav><nav aria-label="Lessons &amp; Programs"><h3>Lessons &amp; Programs</h3><ul><li><a href="lessons.html">Explore Lessons</a></li><li><a href="lessons.html">JAM Jr. — Introduction to Music</a></li><li><a href="lessons.html">Rock Band</a></li><li><a href="faculty.html">Find Your Instructor</a></li><li><a href="index.html#signup">Request Lessons</a></li><li><a href="tel:+15617476878">Call About Scheduling</a></li></ul></nav><nav aria-label="Information"><h3>Information</h3><ul><li><a href="https://jupiteracademyofmusic.com/health-safety-agreement/">Health &amp; Safety</a></li><li><a href="https://jupiteracademyofmusic.com/contact/">Display &amp; accessibility settings</a></li><li><a href="https://jupiteracademyofmusic.com/privacy-policy/">Privacy Policy</a></li><li><a href="https://jupiteracademyofmusic.com/privacy-policy/">Privacy and cookie information</a></li><li><span aria-label="Terms of Use page not yet published" class="jam260-terms-text">Terms of Use</span></li><li><a href="./feedback.html">Give Feedback</a></li></ul></nav></div><div class="jam-v92-footer-bottom"><p class="jam-footer-legal">© 2022–<span class="js-current-year" id="year">2026</span> Jupiter Academy of Music LLC. All rights reserved.</p><p class="jam-v92-credit"><span class="jam-site-version-label" title="Website year · last-edited month">Site v1.12</span><span aria-hidden="true" class="jam-footer-dot">·</span> Website designed by <a href="#faculty-1">August Kokus</a></p></div></div></div></footer>
 <button aria-controls="a11yPanel" aria-expanded="false" aria-label="Open accessibility and sensory settings" class="a11y-launch" id="a11yLaunch" title="Accessibility options — text size, contrast and reduced motion" type="button"><svg aria-hidden="true" class="jam239-accessibility-symbol jam255-classic-access" focusable="false" viewbox="0 0 40 40"><circle cx="20" cy="8.4" fill="currentColor" r="3.2"></circle><path d="M9 16.2c7.3 2.1 14.7 2.1 22 0M20 18v9.3M20 26.2l-6.2 9M20 26.2l6.2 9" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.25"></path></svg></button><div aria-hidden="true" aria-label="Accessibility and sensory settings" class="a11y-panel" id="a11yPanel" role="region">
 <div class="jam-a11y-panel-header">
 <span aria-hidden="true" class="jam-a11y-panel-symbol"><svg aria-hidden="true" focusable="false" viewbox="0 0 32 32"><circle cx="16" cy="16" r="13.4"></circle><circle cx="16" cy="9.2" r="2.3"></circle><path d="M7.5 14.3 16 16.3l8.5-2M16 16.3v6.2l-4.8 5.1M16 22.5l4.8 5.1"></path></svg></span>
@@ -10079,7 +10052,7 @@ restoreFromURL();
   save();sync();
 })();
 </script>
-<!-- v259: retired competing hex animation controller jam-mnc-hex-runtime -->
+
 <script id="jam-v18-search-shortcuts-owner">
 (()=>{
   'use strict';
@@ -10912,8 +10885,8 @@ restoreFromURL();
      The markup and click targets above remain unchanged. */
 })();
 </script>
-<!-- JAM-FACULTY-V61-PROFILE-PEEK-ONE-LINE-INSTRUMENTS-SCROLLBAR-2026.09.25 -->
-<!-- JAM-FACULTY-V62-RESEARCH-SEO-LANGUAGE-MENU-HARDENING-2026.09.25 -->
+
+
 <script id="jam-faculty-v63-instrument-overflow-scrollbar-gap-runtime">
 (()=>{
   'use strict';
@@ -10995,7 +10968,7 @@ restoreFromURL();
   queue();
 })();
 </script>
-<!-- JAM-FACULTY-V63-INSTRUMENT-OVERFLOW-SCROLLBAR-GAP-RESTORED-2026.09.25 -->
+
 <script id="jam-v65-seasonal-ribbon-search-notes-runtime">
 (()=>{
   'use strict';
@@ -11186,7 +11159,7 @@ restoreFromURL();
   });
 })();
 </script>
-<!-- JAM-FACULTY-V197-EASTERN-HOLIDAY-PRIORITY-CALENDAR-2026.10.22 -->
+
 <script id="jam-faculty-v66-performance-voice-runtime">
 (()=>{
   'use strict';
@@ -11294,8 +11267,8 @@ restoreFromURL();
   }
 })();
 </script>
-<!-- JAM-FACULTY-V66-PERFORMANCE-EMOJI-VOICE-REFINEMENT-2026.09.25 -->
-<!-- JAM-FACULTY-BEST-V68-PRODUCTION-2026.09.25 -->
+
+
 <script id="jam-faculty-v68-production-runtime">
 (()=>{
   'use strict';
@@ -11323,16 +11296,16 @@ restoreFromURL();
 
 })();
 </script>
-<!-- JAM-FACULTY-PERFECTED-V71-FUSION-DISTINCTIONS-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V72-TITLE-KEYBOARD-CORNER-DISTINCTIONS-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V73-EMOJI-FLIP-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V74-TIGHT-DISTINCTION-INSET-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V75-MUSICAL-EMOJI-LOGIC-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V76-WITHOUT-COMPROMISE-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V77-FRAME-RELATIVE-DISTINCTIONS-MUSICAL-FIRST-PAINT-2026.09.25 -->
-<!-- JAM-FACULTY-PERFECTED-V78-BIO-CURIOSITY-INSTRUMENT-ONE-LINE-2026.09.25 -->
-<!-- v167: retired duplicate v78 instrument-row measurement; v116 owns it. -->
-<!-- JAM-FACULTY-PERFECTED-V79-PRELIVE-HARDENING-2026.09.25 -->
+
+
+
+
+
+
+
+
+
+
 <script id="jam-faculty-v79-prelive-runtime">
 (()=>{
   'use strict';
@@ -11356,12 +11329,12 @@ restoreFromURL();
 
 })();
 </script>
-<!-- JAM-FACULTY-PERFECTED-V80-LIVE-CANDIDATE-2026.09.25 -->
-<!-- JAM-FACULTY-V81-DESKTOP-RESPONSIVE-POLISH-2026.09.25 -->
-<!-- JAM-FACULTY-V82-GREGORY-STAFF-DISTINCTION-2026.09.25 -->
-<!-- JAM-FACULTY-FINAL-V83-QUIET-A11Y-SHIP-2026.09.25 -->
-<!-- JAM-FACULTY-FINAL-V84-TURQUOISE-STAFF-2026.09.25 -->
-<!-- JAM-FACULTY-V87-STABLE-QUICKLINKS-ONE-LINE-INSTRUMENTS-2026.10.04 -->
+
+
+
+
+
+
 <script id="jam-v88-search-engagement">
 (()=>{
   const search=document.getElementById('facultySearch');
@@ -11420,10 +11393,10 @@ restoreFromURL();
   }
 })();
 </script>
-<!-- JAM V90 — solid white instructor names, choreographed search ellipsis, single upright bio emoji. -->
-<!-- JAM-FACULTY-V148-GREGORY-GUITAR-CLUB-AND-ROCK-BAND-2026.10.09 -->
+
+
 <script id="jam-faculty-build-marker">(()=>{'use strict';document.documentElement.dataset.jamFacultyBuild='247';window.JAMFacultyBuild=Object.freeze({version:200,label:'v198 stability preserved; v200 unified faculty and footer refinements',contracts:Object.freeze({bioPreviewLines:4,instrumentRows:2,overflowAction:'View all →',titleCommand:'TITLE',facultyDistinctions:['Owner','Founder','Primary Contact','Admin','Program'],virtualKeyboard:false,globalKeyboardShortcuts:false,gregoryExperienceYears:25})})})();</script>
-<!-- JAM-FACULTY-V100-CARD-HIERARCHY-2026.10.06 -->
+
 <script id="jam-faculty-v102-preferred-instructor-handoff">
 (()=>{
   'use strict';
@@ -11437,8 +11410,8 @@ restoreFromURL();
   });
 })();
 </script>
-<!-- V116: duplicate shared-menu-v4 controller removed; original inert/focus-aware menu is authoritative. -->
-<!-- v259: retired competing hex animation controller jam-faculty-v110-index-hex-parallax-runtime -->
+
+
 <script id="jam-faculty-v180-balanced-instrument-runtime">
 (()=>{
 'use strict';
@@ -11775,7 +11748,7 @@ if(/^#faculty-\d+$/.test(location.hash))window.addEventListener('load',visitHash
  update();
 })();
 </script>
-<!-- v179: retired v142 width-dependent chip centering. Two-slot layout owns alignment. -->
+
 <script id="jam-faculty-v146-logic-accessibility-ipad-search">
 
 (()=>{
@@ -11932,7 +11905,7 @@ if(consent){new MutationObserver(syncConsentOverlap).observe(consent,{attributes
   }
 })();
 </script>
-<!-- v215: retired legacy A-Z orbital animation; sort itself remains handled by canonical directory script. -->
+
 <script id="jam-faculty-v193-layout-and-first-impression">
 
 (()=>{
