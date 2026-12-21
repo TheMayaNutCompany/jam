@@ -5660,18 +5660,11 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 @media(prefers-reduced-motion:reduce){.hero .hero-slide.active{animation:none!important}}
 </style>
 <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="jam-site-shared.css">
-<style id="jam-hero-slideshow-style">
-.hero .hero-slide.active{animation:none!important}
-.hero .jam-hero-slideshow-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 12px;margin-top:12px}
-.hero .jam-hero-slideshow-toggle{min-height:44px;padding:6px 14px;border:1px solid #fff;border-radius:999px;background:#071f33;color:#fff;font:inherit;font-size:13px;cursor:pointer}
-.hero .jam-hero-slideshow-toggle[hidden]{display:none}
-.hero .jam-hero-slideshow-tools :focus-visible{outline:2px solid #fff;outline-offset:3px}
-.hero .jam-hero-credit{padding:4px 8px;border-radius:5px;background:#071f33;color:#fff;font-size:12px;line-height:1.4}
-.hero .jam-hero-credit a{color:inherit;text-decoration:underline}
-@media(prefers-reduced-motion:reduce){.hero .hero-slide{transition:none!important}}
-</style>
+
 <style id="jam-print-logo-style">.brand-logo-shell:has(> .jam-print-logo){position:relative!important;overflow:hidden!important;background:#fff!important;isolation:isolate}.brand-logo-shell>.jam-print-logo{position:absolute!important;inset:auto!important;inset-inline-start:50%!important;top:50%!important;transform:translate(-50%,-50%);width:142%!important;height:auto!important;max-width:none!important;max-height:none!important;display:block!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important}</style>
 <style id="jam-print-logo-outline">.jam-footer-logo-placeholder:has(> .jam-print-logo){position:relative!important;overflow:hidden!important;background:#fff!important}.jam-footer-logo-placeholder>.jam-print-logo{position:absolute!important;inset:auto!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:142%!important;height:auto!important;max-width:none!important;max-height:none!important;display:block!important;filter:none!important;box-shadow:none!important}.brand-logo-shell:has(> .jam-print-logo),.jam-footer-logo-placeholder:has(> .jam-print-logo){box-shadow:none!important;outline:1px solid rgba(0,111,184,.35)}.hero .jam-logo-slide{inset:0!important;transform:none!important;filter:none!important;box-shadow:inset 0 0 0 1px rgba(91,192,255,.45)}</style>
+<link rel="stylesheet" href="jam-hero.css">
+<script defer src="jam-hero.js"></script>
 </head>
 <body>
 
@@ -5787,10 +5780,7 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 <main id="main" tabindex="-1">
 <section aria-labelledby="heroTitle" class="hero" id="top">
 
-<div aria-hidden="true" class="hero-media" id="heroMedia">
-<div class="hero-slide active" style="background-image:url('https://upload.wikimedia.org/wikipedia/commons/7/7a/Jupiter_Lighthouse.JPG')"></div>
-<div class="hero-slide jam-logo-slide" style="background-image:url('assets/images/brand/jam-logo-print.jpg');background-size:contain;background-repeat:no-repeat;background-color:#fff;background-position:center"></div>
-</div>
+<div aria-hidden="true" class="hero-media" id="heroMedia"><img class="jam-hero-photo is-current" alt="" fetchpriority="high" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Jupiter_Lighthouse.JPG"><img class="jam-hero-photo jam-hero-photo-logo" alt="" decoding="async" src="assets/images/brand/jam-logo-print.jpg"></div>
 <div aria-hidden="true" class="hero-shade"></div>
 <div aria-label="Jupiter Academy of Music highlights" class="hero-badges">
 <span class="badge">All Ages</span>
@@ -5810,8 +5800,9 @@ html[data-theme="dark"] .jam-footer-white-zone .jam-v92-footer-bottom p{color:#a
 <a class="btn music-cta" href="faculty.html">Our Instructors</a>
 <a class="btn music-cta" href="languages/">Languages</a>
 </div>
-<div class="jam-hero-slideshow-tools"><button type="button" class="jam-hero-slideshow-toggle" id="jamHeroSlideshowToggle" hidden>Pause backgrounds</button><small class="jam-hero-credit"><a href="https://commons.wikimedia.org/wiki/File:Jupiter_Lighthouse.JPG">Lighthouse photo by Dk100</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · cropped for display</small></div>
+<div class="jam-hero-tools"><small class="jam-hero-credit"><a href="https://commons.wikimedia.org/wiki/File:Jupiter_Lighthouse.JPG">Lighthouse photo by Dk100</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · cropped for display</small></div>
 </div>
+<div class="jam-hero-controls" hidden><button type="button" data-hero-toggle data-pause="Pause backgrounds" data-play="Play backgrounds" aria-label="Pause backgrounds" title="Pause backgrounds"><svg class="jam-hero-pause" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg><svg class="jam-hero-play" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><button type="button" data-hero-next aria-label="Next background" title="Next background"><svg class="jam-hero-next" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M5 5v14l10-7zm12 0h2v14h-2z"/></svg></button></div>
 </section>
 <div class="content">
 <section aria-labelledby="signupTitle" class="section jam-signup-simple" id="signup">
@@ -6057,9 +6048,9 @@ Maplewood Drive. Families commonly approach the area from I-95, Florida's Turnpi
 <section aria-label="Registration" class="section register-band">
 <div>
 <h2>Already spoken with your JAM instructor?</h2>
-<p>Complete your student registration and reserve your place for lessons.</p>
+<p>Contact JAM with questions about registration. The online form is not available yet.</p>
 </div>
-<a class="btn" href="registration/">Student Registration</a>
+<a class="btn" href="registration/">Ask About Registration</a>
 </section>
 <section aria-labelledby="reviewsTitle" class="section jam-reviews-section">
 <div class="section-head jam-reviews-head">
@@ -6773,6 +6764,6 @@ Maplewood Drive. Families commonly approach the area from I-95, Florida's Turnpi
   if(!a || !v || v.length>80 || !/^[\p{L} .'’,-]+$/u.test(v))return;
   a.href += '&body='+encodeURIComponent('Hi Brad, I’m interested in lessons with '+v+'. Could you let me know what times are available?');
 })();
-</script><script id="jam-hero-slideshow">(()=>{const button=document.getElementById('jamHeroSlideshowToggle');const slides=Array.from(document.querySelectorAll('#heroMedia .hero-slide'));if(!button||slides.length<2)return;const motion=window.matchMedia('(prefers-reduced-motion: reduce)');const root=document.documentElement;const reduced=()=>motion.matches||root.dataset.jamMotion==='off'||root.dataset.motion==='reduced'||root.classList.contains('jam-lite-mode')||document.body.classList.contains('a11y-reduce-motion');let active=0,timer=null,paused=false;function show(i){slides[active].classList.remove('active');active=i;slides[active].classList.add('active');}function sync(){if(timer!==null){window.clearInterval(timer);timer=null;}button.hidden=reduced();button.textContent=paused?'Play backgrounds':'Pause backgrounds';if(reduced()){show(0);return;}if(!paused&&!document.hidden)timer=window.setInterval(()=>show((active+1)%slides.length),5000);}button.addEventListener('click',()=>{paused=!paused;sync();});document.addEventListener('visibilitychange',sync);if(motion.addEventListener)motion.addEventListener('change',sync);else if(motion.addListener)motion.addListener(sync);const observer=new MutationObserver(sync);observer.observe(root,{attributes:true,attributeFilter:['data-jam-motion','data-motion','class']});observer.observe(document.body,{attributes:true,attributeFilter:['class']});sync();})();</script>
+</script>
 </body>
 </html>

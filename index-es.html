@@ -10091,6 +10091,8 @@ html[data-theme=dark] .jam224-rate-45 .jam273-recommended{color:#e2ffed!importan
 <meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="jam-site-shared.css">
 <style id="jam-print-logo-style">.brand-logo-shell:has(> .jam-print-logo){position:relative!important;overflow:hidden!important;background:#fff!important;isolation:isolate}.brand-logo-shell>.jam-print-logo{position:absolute!important;inset:auto!important;inset-inline-start:50%!important;top:50%!important;transform:translate(-50%,-50%);width:142%!important;height:auto!important;max-width:none!important;max-height:none!important;display:block!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important}</style>
 <style id="jam-print-logo-outline">.jam-footer-logo-placeholder:has(> .jam-print-logo){position:relative!important;overflow:hidden!important;background:#fff!important}.jam-footer-logo-placeholder>.jam-print-logo{position:absolute!important;inset:auto!important;left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important;width:142%!important;height:auto!important;max-width:none!important;max-height:none!important;display:block!important;filter:none!important;box-shadow:none!important}.brand-logo-shell:has(> .jam-print-logo),.jam-footer-logo-placeholder:has(> .jam-print-logo){box-shadow:none!important;outline:1px solid rgba(0,111,184,.35)}.hero .jam-logo-slide{inset:0!important;transform:none!important;filter:none!important;box-shadow:inset 0 0 0 1px rgba(91,192,255,.45)}</style>
+<link rel="stylesheet" href="jam-hero.css">
+<script defer src="jam-hero.js"></script>
 </head>
 <body>
 
@@ -10156,7 +10158,7 @@ html[data-theme=dark] .jam224-rate-45 .jam273-recommended{color:#e2ffed!importan
 <main id="main" tabindex="-1">
 <section aria-labelledby="heroTitle" class="hero" id="top">
 
-<div aria-hidden="true" class="hero-media" id="heroMedia"><img alt="" class="jam273-photo is-current" decoding="async" fetchpriority="high" height="750" src="assets/images/jam-original/Brad2-circle.jpeg" width="1000"/><img alt="" class="jam273-photo" decoding="async" fetchpriority="low" height="750" src="assets/images/jam-original/Brad2-circle.jpeg" width="1000"/><img alt="" class="jam273-photo" decoding="async" fetchpriority="low" height="750" src="assets/images/jam-original/Brad2-circle.jpeg" width="1000"/></div>
+<div aria-hidden="true" class="hero-media" id="heroMedia"><img class="jam-hero-photo is-current" alt="" fetchpriority="high" decoding="async" src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Jupiter_Lighthouse.JPG"><img class="jam-hero-photo jam-hero-photo-logo" alt="" decoding="async" src="assets/images/brand/jam-logo-print.jpg"></div>
 <div aria-hidden="true" class="hero-shade"></div>
 <div aria-label="Información destacada de Jupiter Academy of Music" class="hero-badges">
 <span class="badge">Todas las edades</span>
@@ -10183,8 +10185,10 @@ html[data-theme=dark] .jam224-rate-45 .jam273-recommended{color:#e2ffed!importan
 <a class="btn music-cta" href="faculty.html" hreflang="en-US">Nuestros profesores <span aria-hidden="true" class="jam224-cta-arrow">→</span></a>
 <a class="btn music-cta" href="languages/">Idiomas</a>
 </div>
+<div class="jam-hero-tools"><small class="jam-hero-credit"><a href="https://commons.wikimedia.org/wiki/File:Jupiter_Lighthouse.JPG">Foto del faro por Dk100</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a> · recortada para esta página</small></div>
 </div>
-<button aria-pressed="false" class="jam273-slideshow-toggle" data-pause="Pausar fotos" data-play="Reanudar fotos" hidden="" id="jam273Slideshow" type="button">Pausar fotos</button></section>
+<div class="jam-hero-controls" hidden><button type="button" data-hero-toggle data-pause="Pausar fondos" data-play="Reproducir fondos" aria-label="Pausar fondos" title="Pausar fondos"><svg class="jam-hero-pause" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg><svg class="jam-hero-play" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button><button type="button" data-hero-next aria-label="Siguiente fondo" title="Siguiente fondo"><svg class="jam-hero-next" aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M5 5v14l10-7zm12 0h2v14h-2z"/></svg></button></div>
+</section>
 <div class="content">
 <section aria-labelledby="jam220-price-preview-title" class="jam220-price-preview"><div class="jam220-price-inner"><div><span class="jam220-eyebrow">PRECIOS CLAROS</span><h2 id="jam220-price-preview-title">Consulta las tarifas de clases</h2><p>Tarifas claras para clases particulares semanales. Elige la duración y confirmaremos contigo la disponibilidad del profesor.</p></div><div aria-label="Precios publicados por clase particular" class="jam220-price-minis jam224-rate-options">
 <a aria-label="Recomendada: Clase particular de 45 minutos, 59 dólares; ver tarifas" class="jam224-rate-card jam224-rate-45" href="rates.html#lesson-rates" hreflang="en-US">
@@ -10237,12 +10241,12 @@ html[data-theme=dark] .jam224-rate-45 .jam273-recommended{color:#e2ffed!importan
 <div class="jam-quick-card-copy"><span>Busca profesores por instrumento.</span><span>Conoce a los profesores de JAM.</span><span>Elige un profesor antes de solicitar una clase.</span></div>
 </article>
 <article class="jam-quick-card" data-jam-quick-card="registration">
-<a aria-label="Abrir el formulario de inscripción de JAM" class="jam-quick-card-title" href="registro/">
+<a aria-label="Consultar sobre la inscripción en JAM" class="jam-quick-card-title" href="registro/">
             ¿Ya hablaste con tu profesor?
           </a>
 <div class="jam-quick-card-copy">
-<span>Completa la inscripción del alumno.</span>
-<span>Reserva tu plaza para clases.</span>
+<span>Escríbenos si tienes preguntas sobre la inscripción.</span>
+<span>El formulario en línea aún no está disponible.</span>
 <span>Continúa después de hablar con tu profesor.</span>
 </div>
 </article>
@@ -12636,15 +12640,6 @@ body #signup .jam-signup-title-plaque h2 .jam-signup-title-whisper {
   body #signup .jam-signup-title-plaque h2 {gap:1px!important;}
 }
 </style>
-<script id="jam273-slideshow-js">(()=>{
-const media=document.getElementById('heroMedia'),btn=document.getElementById('jam273Slideshow');if(!media||!btn)return;
-const root=document.documentElement,images=[...media.querySelectorAll('.jam273-photo')],mq=matchMedia('(prefers-reduced-motion: reduce)');let current=0,timer=null,paused=false;
-const reduced=()=>mq.matches||root.dataset.jamMotion==='off'||root.dataset.motion==='reduced'||root.classList.contains('jam-lite-mode')||document.body.classList.contains('a11y-reduce-motion');
-const ready=i=>images[i].complete&&images[i].naturalWidth>0;
-function show(i){if(i===current)return;images.forEach((im,j)=>{im.classList.toggle('is-outgoing',j===current);im.classList.toggle('is-current',j===i)});current=i;}
-function advance(){for(let k=1;k<images.length;k++){let i=(current+k)%images.length;if(ready(i)){show(i);break;}}}
-function sync(){clearInterval(timer);timer=null;const stop=paused||reduced()||document.hidden;media.classList.toggle('is-paused',stop);btn.hidden=reduced()||images.filter((_,i)=>ready(i)).length<2;btn.textContent=paused?btn.dataset.play:btn.dataset.pause;btn.setAttribute('aria-pressed',String(paused));if(!stop&&!btn.hidden)timer=setInterval(advance,5000);}
-images.forEach((im,i)=>{const changed=()=>{if(!ready(current)&&ready(i))show(i);sync()};im.addEventListener('load',changed);im.addEventListener('error',changed);});btn.addEventListener('click',()=>{paused=!paused;sync()});mq.addEventListener('change',sync);document.addEventListener('visibilitychange',sync);new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-jam-motion','data-motion','class']});if(!ready(current)){let i=images.findIndex((_,j)=>ready(j));if(i>=0)show(i)}sync();
-})();</script><style id="jam-v278-menu-inert-scope">html body.menu-open .site-header.jam-shared-site-header :is(.brand-link,.header-actions,#menuBtn.menu-btn){pointer-events:none!important}html body.menu-open .site-header.jam-shared-site-header #menuBtn.menu-btn{visibility:hidden!important}</style>
+<style id="jam-v278-menu-inert-scope">html body.menu-open .site-header.jam-shared-site-header :is(.brand-link,.header-actions,#menuBtn.menu-btn){pointer-events:none!important}html body.menu-open .site-header.jam-shared-site-header #menuBtn.menu-btn{visibility:hidden!important}</style>
 </body>
 </html>

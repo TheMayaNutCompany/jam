@@ -1,0 +1,21 @@
+html body #top.hero .hero-copy{border:1.5px solid rgba(255,255,255,.88)!important;background:rgba(4,25,43,.48)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:none!important}
+#top.hero #heroMedia .jam-hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%;opacity:0;transition:opacity .65s ease;pointer-events:none}
+#top.hero #heroMedia .jam-hero-photo.is-current{opacity:1}
+#top.hero #heroMedia .jam-hero-photo-logo{object-fit:contain;object-position:center;background:#fff}
+#top.hero .jam-hero-tools,#top.hero .jam-hero-controls{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 12px}
+#top.hero .jam-hero-tools{margin-top:12px}
+#top.hero .jam-hero-controls [hidden],#top.hero .jam-hero-controls[hidden]{display:none!important}
+#top.hero .jam-hero-controls button{min-height:44px;padding:6px 14px;border:1px solid #fff;border-radius:999px;background:#071f33;color:#fff;font:inherit;font-size:13px;cursor:pointer}
+#top.hero .jam-hero-tools :focus-visible{outline:2px solid #fff;outline-offset:3px}
+#top.hero .jam-hero-credit{padding:4px 8px;border-radius:5px;background:#071f33;color:#fff;font-size:12px;line-height:1.4}
+#top.hero .jam-hero-credit a{color:inherit;text-decoration:underline}
+html[data-jam-motion=off] #top.hero #heroMedia .jam-hero-photo,html[data-motion=reduced] #top.hero #heroMedia .jam-hero-photo,html.jam-lite-mode #top.hero #heroMedia .jam-hero-photo,body.a11y-reduce-motion #top.hero #heroMedia .jam-hero-photo{transition:none!important}
+@media(prefers-reduced-motion:reduce){#top.hero #heroMedia .jam-hero-photo{transition:none!important}}
+@media(forced-colors:active){html body #top.hero .hero-copy{background:Canvas!important;border-color:CanvasText!important}#top.hero .jam-hero-tools :focus-visible{outline-color:Highlight}}
+html body main #top.hero{padding-bottom:54px!important}
+#top.hero .jam-hero-controls{position:absolute;inset-inline-end:10px;bottom:5px;z-index:5;gap:0}
+#top.hero .jam-hero-controls button{height:44px;width:44px;min-height:44px;padding:0;display:grid;place-items:center;background:transparent;border:0;border-radius:50%}
+#top.hero .jam-hero-controls button svg{width:30px;height:30px;box-sizing:border-box;padding:6px;border:1px solid #fff;border-radius:50%;background:#071f33;color:#fff}
+#top.hero .jam-hero-controls button .jam-hero-play,#top.hero .jam-hero-controls button.is-paused .jam-hero-pause{display:none}
+#top.hero .jam-hero-controls button.is-paused .jam-hero-play{display:block}
+#top.hero .jam-hero-controls button:focus-visible{outline:2px solid #fff;outline-offset:-1px}
